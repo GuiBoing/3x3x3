@@ -3,7 +3,7 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	#teste do boing
+	#teste do boing bem sucedido, agora testamos o pedro
 	pass # Replace with function body.
 
 
