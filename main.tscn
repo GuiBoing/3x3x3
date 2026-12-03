@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bvsjin2qjetv4" path="res://gamer.tscn" id="2_lquwl"]
 [ext_resource type="Script" uid="uid://uoq38untnjrt" path="res://hud.gd" id="3_h2yge"]
 [ext_resource type="Texture2D" uid="uid://c3ahmjjtaa07h" path="res://background.png" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://cfv1cdyfn65e6" path="res://enemy.tscn" id="6_7mycd"]
 
 [node name="Main" type="Node2D" unique_id=374771133]
 script = ExtResource("1_ig7tw")
@@ -25,3 +26,6 @@ script = ExtResource("3_h2yge")
 [node name="Gamer" parent="." unique_id=891148181 instance=ExtResource("2_lquwl")]
 light_mask = 4
 visibility_layer = 4
+
+[node name="Enemy" parent="." unique_id=1535122514 instance=ExtResource("6_7mycd")]
+position = Vector2(7, -33)

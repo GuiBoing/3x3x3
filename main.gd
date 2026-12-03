@@ -1,6 +1,6 @@
 extends Node2D
 @onready var gamer = $Gamer;
-@onready var Hud: Hud = $Hud
+@onready var Hud = $Hud
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	startGame()
@@ -9,6 +9,9 @@ func _ready() -> void:
 
 # change _delta to delta if parameter USED
 func _process(_delta: float) -> void:
+
+	if Hud.lifeBar.value == 0:
+		endGame();
 	if Input.is_action_just_released("action-right") && Hud.rightBar.value == 100:
 			execActionRight();
 	if Input.is_action_just_released("action-left") && Hud.leftBar.value == 100:
@@ -19,8 +22,11 @@ func _process(_delta: float) -> void:
 	
 func startGame() -> void:
 	print("teste");
+	Hud.lifeBar.value = 3
+	pass
 
-	
+func endGame() -> void:
+	Hud.startMenu.show();
 	pass
 
 func execActionRight() -> void:
@@ -36,4 +42,5 @@ func execActionLeft() -> void:
 func execActionHeart() -> void:
 	gamer.playAnimationHeart();
 	Hud.heartBar.value = 0;
+	Hud.lifeBar.value -= 1;
 	pass

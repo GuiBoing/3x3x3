@@ -39,14 +39,14 @@ texture = ExtResource("1_64ctp")
 texture = ExtResource("3_8sq4i")
 centered = false
 
-[node name="heart" type="TextureProgressBar" parent="." unique_id=2079529950]
+[node name="lifeBar" type="TextureProgressBar" parent="." unique_id=2079529950]
 layout_mode = 0
 offset_left = 287.0
 offset_top = 279.0
 offset_right = 365.0
 offset_bottom = 360.0
 max_value = 3.0
-value = 3.0
+value = 1.0
 fill_mode = 1
 texture_under = ExtResource("3_1fv7p")
 texture_over = ExtResource("4_4u2vk")

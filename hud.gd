@@ -1,10 +1,13 @@
-class_name Hud
 extends Control
 
+@onready var lifeBar: TextureProgressBar = $lifeBar
+@onready var startMenu: TextureProgressBar = $lifeBar
+@onready var mainMenu: TextureProgressBar = $lifeBar
 @onready var leftBar: TextureProgressBar = $gaugeBarLeft
 @onready var heartBar: TextureProgressBar = $gaugeBarHeart
 @onready var rightBar: TextureProgressBar = $gaugeBarRight
 @export var gaugeRatio: float = 0.5
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
