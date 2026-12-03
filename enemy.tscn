@@ -6,11 +6,125 @@
 
 [sub_resource type="LabelSettings" id="LabelSettings_t2dwb"]
 
+[sub_resource type="Animation" id="Animation_qi2p4"]
+resource_name = "EnemyAttack"
+length = 3.2
+step = 0.2
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animated/eyenemy:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0, 0),
+"points": PackedFloat32Array(307, -0.25, 0, 0.25, 0, 233, -0.13333334, 12.333334, 0, 0, 307, -0.25, 0, 0.25, 0, 408, -0.13666666, -16.833332, 0, 0, 307, -0.073333345, 16.833334, 0, 0, 307, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.4, 0.8, 1.6, 1.8, 2.44)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animated/eyenemy:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0, 0),
+"points": PackedFloat32Array(111, -0.25, 0, 0.25, 0, 96, -0.13333334, 2.5000002, 0, 0, 111, -0.25, 0, 0.25, 0, 78, -0.13666666, 5.5, 0, 0, 185, -0.073333345, -17.833334, 0, 0, 111, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.4, 0.8, 1.6, 1.8, 2.44)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("animated/eyenemy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.13333334, 0, 0, 0, 0, -0.25, 0, 0.25, 0, 0, -0.13666666, 0, 0, 0, 0, -0.073333345, 0, 0, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.4, 0.8, 1.6, 1.8, 2.44)
+}
+
+[sub_resource type="Animation" id="Animation_3yqyl"]
+resource_name = "EnemyDeath"
+length = 2.4
+step = 0.2
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animated/eyenemy:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 0),
+"points": PackedFloat32Array(307, -0.25, 0, 0.25, 0, 256, -0.025000002, 8.500001, 0, 0, 373, -0.023333332, -19.5, 0, 0, 316, -0.026666667, 9.5, 0, 0, 304, -0.20333335, 2, 0, 0),
+"times": PackedFloat32Array(0, 0.15, 0.29, 0.45, 2.2)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animated/eyenemy:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 0),
+"points": PackedFloat32Array(111, -0.25, 0, 0.25, 0, 96, -0.025000002, 2.5, 0, 0, 87, -0.023333332, 1.5, 0, 0, 66, -0.026666667, 3.5, 0, 0, 161, -0.20333335, -15.833334, 0, 0),
+"times": PackedFloat32Array(0, 0.15, 0.29, 0.45, 2.2)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("animated/eyenemy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.025000002, 0, 0, 0, 0, -0.023333332, 0, 0, 0, 0, -0.026666667, 0, 0, 0, 0, -0.20333335, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.15, 0.29, 0.45, 2.2)
+}
+
+[sub_resource type="Animation" id="Animation_wujgv"]
+resource_name = "EnemyHurt"
+length = 1.2
+step = 0.2
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animated/eyenemy:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 0),
+"points": PackedFloat32Array(307, -0.25, 0, 0.25, 0, 261, -0.018333334, 7.6666675, 0, 0, 337, -0.018333334, -12.666668, 0, 0, 383, -0.021666666, -7.666667, 0, 0, 307, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.11, 0.22, 0.35, 1.05)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animated/eyenemy:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 0),
+"points": PackedFloat32Array(111, -0.25, 0, 0.25, 0, 147, -0.018333334, -6.0000005, 0, 0, 109, -0.018333334, 6.333334, 0, 0, 70, -0.021666666, 6.5, 0, 0, 111, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.11, 0.22, 0.35, 1.05)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("animated/eyenemy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 2, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.018333334, 0, 0, 0, 0, -0.018333334, 0, 0, 0, 0, -0.021666666, 0, 0, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.11, 0.22, 0.35, 1.05)
+}
+
 [sub_resource type="Animation" id="Animation_iifgy"]
 resource_name = "EnemyIdle"
 length = 3.1666667
 loop_mode = 1
-step = 0.099
+step = 0.2
 tracks/0/type = "bezier"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -83,6 +197,9 @@ tracks/2/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_3yqyl"]
 _data = {
+&"EnemyAttack": SubResource("Animation_qi2p4"),
+&"EnemyDeath": SubResource("Animation_3yqyl"),
+&"EnemyHurt": SubResource("Animation_wujgv"),
 &"EnemyIdle": SubResource("Animation_iifgy"),
 &"RESET": SubResource("Animation_epg4t")
 }
