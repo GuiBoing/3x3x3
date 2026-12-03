@@ -14,7 +14,7 @@ func _process(delta: float) -> void:
 		null;
 	if Input.is_action_just_released("action-left"):
 		print("action-left")
-		#gamer.playAnimationLeft();
+		gamer.playAnimationLeft();
 		null;
 	if Input.is_action_just_released("action-heart"):
 		print("action-heart")

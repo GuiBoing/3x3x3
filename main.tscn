@@ -16,13 +16,12 @@ offset_bottom = 40.0
 texture = ExtResource("4_1bvp3")
 expand_mode = 5
 
-[node name="Gamer" parent="." unique_id=891148181 instance=ExtResource("2_lquwl")]
-light_mask = 4
-visibility_layer = 4
-position = Vector2(305, 188)
-
 [node name="Hud" parent="." unique_id=1913462821 instance=ExtResource("2_0xm2m")]
 offset_bottom = 360.0
 size_flags_horizontal = 4
 size_flags_vertical = 8
 script = ExtResource("3_h2yge")
+
+[node name="Gamer" parent="." unique_id=891148181 instance=ExtResource("2_lquwl")]
+light_mask = 4
+visibility_layer = 4

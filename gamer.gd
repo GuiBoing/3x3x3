@@ -13,8 +13,8 @@ func _process(delta: float) -> void:
 
 
 func playAnimationLeft() -> void:
-	leftSprite.show();
+	#leftSprite.show();
 	if !leftSprite.is_playing():
 		leftSprite.play("GENERIC");
-	leftSprite.hide();
+	#leftSprite.hide();
 	pass

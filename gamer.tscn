@@ -2,15 +2,19 @@
 
 [ext_resource type="Script" uid="uid://ds1ctgypnq5hn" path="res://gamer.gd" id="1_mhkpb"]
 [ext_resource type="Texture2D" uid="uid://csy5in13qwsg2" path="res://icon.svg" id="2_5q3ya"]
+[ext_resource type="Texture2D" uid="uid://cwv0mddgjbtro" path="res://internet-JR.png" id="2_6jyot"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_m2va7"]
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": ExtResource("2_5q3ya")
+}, {
+"duration": 1.0,
 "texture": null
 }, {
 "duration": 1.0,
-"texture": ExtResource("2_5q3ya")
+"texture": ExtResource("2_6jyot")
 }, {
 "duration": 1.0,
 "texture": null
@@ -34,8 +38,7 @@ script = ExtResource("1_mhkpb")
 [node name="Left" type="Node2D" parent="." unique_id=1746999063]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Left" unique_id=1284486696]
-position = Vector2(267, 174)
+position = Vector2(270, 174)
+scale = Vector2(0.38621444, 0.32596686)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
-frame = 3
-frame_progress = 1.0

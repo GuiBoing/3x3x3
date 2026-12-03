@@ -20,32 +20,39 @@ offset_right = 640.0
 offset_bottom = 360.0
 texture = ExtResource("1_64ctp")
 
-[node name="gaugeBarLeft" type="ProgressBar" parent="." unique_id=2094742556]
-layout_mode = 0
-offset_left = 532.0
-offset_top = 245.0
-offset_right = 632.0
-offset_bottom = 275.0
-theme = ExtResource("1_37p78")
-value = 20.0
-fill_mode = 1
-
 [node name="Barras3x" type="Sprite2D" parent="." unique_id=1405133571]
 texture = ExtResource("3_8sq4i")
 centered = false
 
-[node name="gaugeBarRight" type="ProgressBar" parent="." unique_id=1732568581]
+[node name="gaugeBarHeart" type="TextureProgressBar" parent="." unique_id=2091397414]
 custom_minimum_size = Vector2(100, 30)
 layout_mode = 0
-offset_left = 532.0
-offset_top = 325.0
-offset_right = 632.0
-offset_bottom = 355.0
+offset_left = 83.0
+offset_top = 298.0
+offset_right = 183.0
+offset_bottom = 359.0
 theme = ExtResource("1_37p78")
-value = 80.0
-fill_mode = 1
+value = 25.0
+fill_mode = 3
+texture_under = ExtResource("4_1xsix")
+texture_over = ExtResource("5_rftc2")
+texture_progress = ExtResource("6_61f8s")
 
-[node name="gaugeBarHeart" type="TextureProgressBar" parent="." unique_id=2091397414]
+[node name="gaugeBarRight" type="TextureProgressBar" parent="." unique_id=1057229165]
+custom_minimum_size = Vector2(100, 30)
+layout_mode = 0
+offset_left = 83.0
+offset_top = 298.0
+offset_right = 183.0
+offset_bottom = 359.0
+theme = ExtResource("1_37p78")
+value = 25.0
+fill_mode = 3
+texture_under = ExtResource("4_1xsix")
+texture_over = ExtResource("5_rftc2")
+texture_progress = ExtResource("6_61f8s")
+
+[node name="gaugeBarLeft" type="TextureProgressBar" parent="." unique_id=854150509]
 custom_minimum_size = Vector2(100, 30)
 layout_mode = 0
 offset_left = 83.0
