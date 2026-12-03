@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bvsjin2qjetv4"]
+
+[ext_resource type="Script" uid="uid://ds1ctgypnq5hn" path="res://gamer.gd" id="1_mhkpb"]
+[ext_resource type="Texture2D" uid="uid://csy5in13qwsg2" path="res://icon.svg" id="2_5q3ya"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_m2va7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5q3ya")
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5q3ya")
+}],
+"loop": 0,
+"name": &"GENERIC",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[node name="Gamer" type="Node2D" unique_id=891148181]
+script = ExtResource("1_mhkpb")
+
+[node name="Left" type="Node2D" parent="." unique_id=1746999063]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Left" unique_id=1284486696]
+position = Vector2(306, 477)
+sprite_frames = SubResource("SpriteFrames_m2va7")
+animation = &"GENERIC"

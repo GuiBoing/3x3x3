@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://cs0cdtwn5p3s2"]
+
+[ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="1_37p78"]
+[ext_resource type="Texture2D" uid="uid://rc1kj3wkhpc4" path="res://UI.png" id="1_64ctp"]
+
+[node name="Hud" type="Control" unique_id=1913462821]
+custom_minimum_size = Vector2(1280, 30)
+custom_maximum_size = Vector2(1280, 30)
+layout_mode = 3
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -640.0
+offset_top = -30.0
+offset_right = 640.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=796158751]
+custom_minimum_size = Vector2(1280, 720)
+layout_mode = 0
+offset_left = 2.0
+offset_top = -688.0
+offset_right = 1282.0
+offset_bottom = 32.0
+texture = ExtResource("1_64ctp")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1255313424]
+layout_mode = 0
+offset_top = -12.0
+offset_right = 1277.0
+offset_bottom = 18.0
+theme_override_constants/separation = 120
+alignment = 1
+
+[node name="gaugeBarLeft" type="ProgressBar" parent="HBoxContainer" unique_id=1480314451]
+custom_minimum_size = Vector2(200, 30)
+custom_maximum_size = Vector2(200, 30)
+layout_mode = 2
+theme = ExtResource("1_37p78")
+value = 20.0
+show_percentage = false
+
+[node name="gaugeBarHeart" type="ProgressBar" parent="HBoxContainer" unique_id=296645152]
+custom_minimum_size = Vector2(200, 30)
+custom_maximum_size = Vector2(200, 30)
+layout_mode = 2
+theme = ExtResource("1_37p78")
+value = 20.0
+show_percentage = false
+
+[node name="gaugeBarRight" type="ProgressBar" parent="HBoxContainer" unique_id=157078561]
+custom_minimum_size = Vector2(200, 30)
+custom_maximum_size = Vector2(200, 30)
+layout_mode = 2
+theme = ExtResource("1_37p78")
+value = 20.0
+show_percentage = false
