@@ -1,131 +1,97 @@
 [gd_scene format=3 uid="uid://cfv1cdyfn65e6"]
 
-[ext_resource type="Texture2D" uid="uid://bo032bbvl5oel" path="res://fih-animation/frame_18_delay-0.09s.png" id="1_g2u8i"]
 [ext_resource type="Script" uid="uid://pisrrqipeh4n" path="res://enemy.gd" id="1_otto8"]
-[ext_resource type="Texture2D" uid="uid://byxxywugxped4" path="res://fih-animation/frame_19_delay-0.09s.png" id="2_otto8"]
-[ext_resource type="Texture2D" uid="uid://eln41k44l7kk" path="res://fih-animation/frame_20_delay-0.09s.png" id="3_8q82m"]
-[ext_resource type="Texture2D" uid="uid://pmxw3mu8784f" path="res://fih-animation/frame_21_delay-0.09s.png" id="4_epc7x"]
-[ext_resource type="Texture2D" uid="uid://elqarljlch5x" path="res://fih-animation/frame_22_delay-0.09s.png" id="5_o7rgc"]
-[ext_resource type="Texture2D" uid="uid://d4in4rsy56x7s" path="res://fih-animation/frame_23_delay-0.09s.png" id="6_kdav3"]
-[ext_resource type="Texture2D" uid="uid://cud88ntijc06" path="res://fih-animation/frame_24_delay-0.09s.png" id="7_jpbtr"]
-[ext_resource type="Texture2D" uid="uid://3yt2dx4ya5vd" path="res://fih-animation/frame_25_delay-0.09s.png" id="8_qgdfx"]
-[ext_resource type="Texture2D" uid="uid://bb0h00lb8t7s1" path="res://fih-animation/frame_26_delay-0.09s.png" id="9_qku5p"]
-[ext_resource type="Texture2D" uid="uid://5058np0pe2vt" path="res://fih-animation/frame_27_delay-0.09s.png" id="10_l1fjw"]
-[ext_resource type="Texture2D" uid="uid://cvfweadmj1goj" path="res://fih-animation/frame_28_delay-0.09s.png" id="11_b5wqg"]
-[ext_resource type="Texture2D" uid="uid://w0sxt1xtln2" path="res://fih-animation/frame_29_delay-0.09s.png" id="12_hgro5"]
-[ext_resource type="Texture2D" uid="uid://caicxrsi1rors" path="res://fih-animation/frame_30_delay-0.09s.png" id="13_18rq2"]
-[ext_resource type="Texture2D" uid="uid://b76ibmc5a0t3o" path="res://fih-animation/frame_31_delay-0.09s.png" id="14_ccdwq"]
-[ext_resource type="Texture2D" uid="uid://cw5a0tlvq66ba" path="res://fih-animation/frame_32_delay-0.09s.png" id="15_0jgdh"]
-[ext_resource type="Texture2D" uid="uid://csietoiml7rep" path="res://fih-animation/frame_33_delay-0.09s.png" id="16_6wg26"]
-[ext_resource type="Texture2D" uid="uid://d4df62ly0e4s2" path="res://fih-animation/frame_34_delay-0.09s.png" id="17_qskgw"]
-[ext_resource type="Texture2D" uid="uid://do14q8sjkr157" path="res://fih-animation/frame_35_delay-0.09s.png" id="18_g3onx"]
+[ext_resource type="Texture2D" path="res://enemies/eyenemy.png" id="3_qi2p4"]
 [ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="20_8q82m"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_t2dwb"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_t2dwb"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("9_qku5p")
-}],
-"loop": 1,
-"name": &"EnemyAtackCenter",
-"speed": 13.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("9_qku5p")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_l1fjw")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_b5wqg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("12_hgro5")
-}, {
-"duration": 1.0,
-"texture": ExtResource("13_18rq2")
-}, {
-"duration": 1.0,
-"texture": ExtResource("14_ccdwq")
-}, {
-"duration": 1.0,
-"texture": ExtResource("15_0jgdh")
-}, {
-"duration": 1.0,
-"texture": ExtResource("16_6wg26")
-}, {
-"duration": 1.0,
-"texture": ExtResource("17_qskgw")
-}, {
-"duration": 1.0,
-"texture": ExtResource("18_g3onx")
-}],
-"loop": 0,
-"name": &"EnemyAtackLeft",
-"speed": 13.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("10_l1fjw")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_qku5p")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_qgdfx")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_jpbtr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_kdav3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_o7rgc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_epc7x")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_8q82m")
-}, {
-"duration": 1.0,
-"texture": ExtResource("2_otto8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("1_g2u8i")
-}],
-"loop": 0,
-"name": &"EnemyAtackRight",
-"speed": 13.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("9_qku5p")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_l1fjw")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_b5wqg")
-}],
-"loop": 2,
-"name": &"EnemyIdle",
-"speed": 2.0
-}]
+[sub_resource type="Animation" id="Animation_iifgy"]
+resource_name = "EnemyIdle"
+length = 3.1666667
+loop_mode = 1
+step = 0.099
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animated/eyenemy:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 0),
+"points": PackedFloat32Array(307, -0.25, 0, 0.25, 0, 225, -0.14166668, 13.666668, 0, 0, 426, -0.15333334, -33.500004, 0, 0, 307, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.85, 1.77, 2.79)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animated/eyenemy:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 0),
+"points": PackedFloat32Array(111, -0.25, 0, 0.25, 0, 129, -0.14166668, -3.0000002, 0, 0, 143, -0.15333334, -2.3333335, 0, 0, 111, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.85, 1.77, 2.79)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("animated/eyenemy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2, 2, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.14166668, 0, 0, 0, 0, -0.15333334, 0, 0, 0, 0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 0.85, 1.77, 2.79)
+}
+
+[sub_resource type="Animation" id="Animation_epg4t"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animated/eyenemy:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(307, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animated/eyenemy:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(111, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("animated/eyenemy:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3yqyl"]
+_data = {
+&"EnemyIdle": SubResource("Animation_iifgy"),
+&"RESET": SubResource("Animation_epg4t")
+}
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8q82m"]
-load_path = "res://.godot/imported/barras1fundo.png-b809a9b47ae86440bee59960546f4a62.ctex"
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_epc7x"]
-load_path = "res://.godot/imported/barras1outline.png-53a6567926eb3941844eeaab5563be0d.ctex"
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o7rgc"]
-load_path = "res://.godot/imported/barras1progresso.png-ca1cf41060e780e7b9f3d0bc94fad426.ctex"
 
 [node name="Enemy" type="Node2D" unique_id=1535122514]
 script = ExtResource("1_otto8")
@@ -141,13 +107,14 @@ label_settings = SubResource("LabelSettings_t2dwb")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="animated" type="AnimatedSprite2D" parent="." unique_id=814240893]
-position = Vector2(245.99998, 47.000004)
-scale = Vector2(0.36111104, 0.51012146)
-sprite_frames = SubResource("SpriteFrames_t2dwb")
-animation = &"EnemyAtackCenter"
-frame_progress = 0.95457983
-centered = false
+[node name="animated" type="AnimationPlayer" parent="." unique_id=2046049089]
+libraries/ = SubResource("AnimationLibrary_3yqyl")
+autoplay = &"EnemyIdle"
+
+[node name="eyenemy" type="Sprite2D" parent="animated" unique_id=1890329687]
+position = Vector2(307, 111)
+texture = ExtResource("3_qi2p4")
+offset = Vector2(0, 27.41)
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=292726662]
 custom_minimum_size = Vector2(100, 30)
