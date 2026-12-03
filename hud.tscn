@@ -2,8 +2,11 @@
 
 [ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="1_37p78"]
 [ext_resource type="Texture2D" uid="uid://rc1kj3wkhpc4" path="res://UI.png" id="1_64ctp"]
+[ext_resource type="Texture2D" uid="uid://cj4aaqh77hm6e" path="res://barras textura/heartback.png" id="3_1fv7p"]
 [ext_resource type="Texture2D" uid="uid://cteod1dkxmch7" path="res://barras3x.png" id="3_8sq4i"]
+[ext_resource type="Texture2D" uid="uid://dsosfrt7bfk6" path="res://barras textura/heartout.png" id="4_4u2vk"]
 [ext_resource type="Texture2D" uid="uid://cw41eq8vfjtlj" path="res://barras textura/bar2back.png" id="4_g10ll"]
+[ext_resource type="Texture2D" uid="uid://dor5sni2qiin1" path="res://barras textura/heartprog.png" id="5_4q17s"]
 [ext_resource type="Texture2D" uid="uid://c12b5xodagtvs" path="res://barras textura/bar2out.png" id="5_gpiub"]
 [ext_resource type="Texture2D" uid="uid://2x3g4bmjchef" path="res://barras textura/bar2prog.png" id="6_amv7k"]
 [ext_resource type="Texture2D" uid="uid://cpw70vl2rrgqe" path="res://barras textura/bar3back.png" id="7_1fv7p"]
@@ -35,6 +38,19 @@ texture = ExtResource("1_64ctp")
 [node name="Barras3x" type="Sprite2D" parent="." unique_id=1405133571]
 texture = ExtResource("3_8sq4i")
 centered = false
+
+[node name="heart" type="TextureProgressBar" parent="." unique_id=2079529950]
+layout_mode = 0
+offset_left = 287.0
+offset_top = 279.0
+offset_right = 365.0
+offset_bottom = 360.0
+max_value = 3.0
+value = 3.0
+fill_mode = 1
+texture_under = ExtResource("3_1fv7p")
+texture_over = ExtResource("4_4u2vk")
+texture_progress = ExtResource("5_4q17s")
 
 [node name="gaugeBarHeart" type="TextureProgressBar" parent="." unique_id=2091397414]
 custom_minimum_size = Vector2(100, 30)
