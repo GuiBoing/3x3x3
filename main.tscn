@@ -28,4 +28,3 @@ light_mask = 4
 visibility_layer = 4
 
 [node name="Enemy" parent="." unique_id=1535122514 instance=ExtResource("6_7mycd")]
-position = Vector2(7, -33)

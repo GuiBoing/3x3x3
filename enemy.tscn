@@ -19,63 +19,15 @@
 [ext_resource type="Texture2D" uid="uid://csietoiml7rep" path="res://fih-animation/frame_33_delay-0.09s.png" id="16_6wg26"]
 [ext_resource type="Texture2D" uid="uid://d4df62ly0e4s2" path="res://fih-animation/frame_34_delay-0.09s.png" id="17_qskgw"]
 [ext_resource type="Texture2D" uid="uid://do14q8sjkr157" path="res://fih-animation/frame_35_delay-0.09s.png" id="18_g3onx"]
+[ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="20_8q82m"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_t2dwb"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_t2dwb"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_g2u8i")
-}, {
-"duration": 1.0,
-"texture": ExtResource("2_otto8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_8q82m")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_epc7x")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_o7rgc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_kdav3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_jpbtr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_qgdfx")
-}, {
-"duration": 1.0,
 "texture": ExtResource("9_qku5p")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_l1fjw")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_b5wqg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("12_hgro5")
-}, {
-"duration": 1.0,
-"texture": ExtResource("13_18rq2")
-}, {
-"duration": 1.0,
-"texture": ExtResource("14_ccdwq")
-}, {
-"duration": 1.0,
-"texture": ExtResource("15_0jgdh")
-}, {
-"duration": 1.0,
-"texture": ExtResource("16_6wg26")
-}, {
-"duration": 1.0,
-"texture": ExtResource("17_qskgw")
-}, {
-"duration": 1.0,
-"texture": ExtResource("18_g3onx")
 }],
 "loop": 1,
 "name": &"EnemyAtackCenter",
@@ -118,43 +70,40 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("1_g2u8i")
-}, {
-"duration": 1.0,
-"texture": ExtResource("2_otto8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_8q82m")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_epc7x")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_o7rgc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_kdav3")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_jpbtr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_qgdfx")
+"texture": ExtResource("10_l1fjw")
 }, {
 "duration": 1.0,
 "texture": ExtResource("9_qku5p")
 }, {
 "duration": 1.0,
-"texture": ExtResource("10_l1fjw")
+"texture": ExtResource("8_qgdfx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jpbtr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_kdav3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_o7rgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_epc7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8q82m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_otto8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_g2u8i")
 }],
 "loop": 0,
 "name": &"EnemyAtackRight",
 "speed": 13.0
 }, {
 "frames": [{
-"duration": 1.0,
-"texture": ExtResource("8_qgdfx")
-}, {
 "duration": 1.0,
 "texture": ExtResource("9_qku5p")
 }, {
@@ -163,23 +112,55 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("11_b5wqg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("12_hgro5")
 }],
 "loop": 2,
 "name": &"EnemyIdle",
-"speed": 9.0
+"speed": 2.0
 }]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8q82m"]
+load_path = "res://.godot/imported/barras1fundo.png-b809a9b47ae86440bee59960546f4a62.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_epc7x"]
+load_path = "res://.godot/imported/barras1outline.png-53a6567926eb3941844eeaab5563be0d.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o7rgc"]
+load_path = "res://.godot/imported/barras1progresso.png-ca1cf41060e780e7b9f3d0bc94fad426.ctex"
 
 [node name="Enemy" type="Node2D" unique_id=1535122514]
 script = ExtResource("1_otto8")
+
+[node name="hp" type="Label" parent="." unique_id=2132689228]
+offset_left = 289.0
+offset_top = 18.0
+offset_right = 329.0
+offset_bottom = 41.0
+theme = ExtResource("20_8q82m")
+text = "4/4"
+label_settings = SubResource("LabelSettings_t2dwb")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="animated" type="AnimatedSprite2D" parent="." unique_id=814240893]
 position = Vector2(245.99998, 47.000004)
 scale = Vector2(0.36111104, 0.51012146)
 sprite_frames = SubResource("SpriteFrames_t2dwb")
 animation = &"EnemyAtackCenter"
-frame = 11
-frame_progress = 0.50597227
+frame_progress = 0.95457983
 centered = false
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=292726662]
+custom_minimum_size = Vector2(100, 30)
+offset_left = 176.0
+offset_top = 34.0
+offset_right = 276.0
+offset_bottom = 95.0
+theme = ExtResource("20_8q82m")
+step = 0.1
+value = 33.0
+fill_mode = 3
+texture_under = SubResource("CompressedTexture2D_8q82m")
+texture_over = SubResource("CompressedTexture2D_epc7x")
+texture_progress = SubResource("CompressedTexture2D_o7rgc")
+
+[connection signal="animation_finished" from="animated" to="." method="_on_animated_animation_finished"]
