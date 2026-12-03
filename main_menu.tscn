@@ -1,28 +1,81 @@
 [gd_scene format=3 uid="uid://c11gn1e4nvpeo"]
 
 [ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://jhvp8bfv5qf7" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://c3ahmjjtaa07h" path="res://background.png" id="2_jix8l"]
+[ext_resource type="FontFile" uid="uid://u0q3tpvsq7sr" path="res://addons/alagard.ttf" id="3_jix8l"]
 
 [node name="mainMenu" type="Control" unique_id=1482855822]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+size_flags_horizontal = 4
+script = ExtResource("1_fu7sn")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=556938826]
+[node name="Background" type="Sprite2D" parent="." unique_id=631950351]
+position = Vector2(321, 181)
+texture = ExtResource("2_jix8l")
+
+[node name="Label" type="Label" parent="." unique_id=2076394118]
 layout_mode = 0
-offset_left = 279.0
-offset_top = 114.0
-offset_right = 319.0
-offset_bottom = 154.0
-
-[node name="Label" type="Label" parent="VBoxContainer" unique_id=2076394118]
-layout_mode = 2
+offset_left = 173.0
+offset_top = 78.0
+offset_right = 467.0
+offset_bottom = 134.0
 theme = ExtResource("1_06t4h")
-text = "videoJames"
+theme_override_fonts/font = ExtResource("3_jix8l")
+text = "Kill the Floating Eye Ball"
+horizontal_alignment = 1
+vertical_alignment = 1
 
-[node name="Button" type="Button" parent="VBoxContainer" unique_id=334318483]
-layout_mode = 2
+[node name="ButtonStart" type="Button" parent="." unique_id=334318483]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -90.5
+offset_top = -22.0
+offset_right = 90.5
+offset_bottom = 22.0
+grow_horizontal = 2
+grow_vertical = 2
 theme = ExtResource("1_06t4h")
+theme_override_colors/font_focus_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_fonts/font = ExtResource("3_jix8l")
 text = "Start"
+
+[node name="ButtonExit" type="Button" parent="." unique_id=2659956]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -89.0
+offset_top = -139.0
+offset_right = 89.0
+offset_bottom = -91.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("1_06t4h")
+theme_override_colors/font_focus_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_fonts/font = ExtResource("3_jix8l")
+text = "Exit"
+
+[connection signal="pressed" from="ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="pressed" from="ButtonExit" to="." method="_on_button_exit_pressed"]
