@@ -1,9 +1,8 @@
 extends Control
 
-
-@onready var leftBar: ProgressBar = $HBoxContainer/gaugeBarLeft
-@onready var heartBar: ProgressBar = $HBoxContainer/gaugeBarHeart
-@onready var rightBar: ProgressBar = $HBoxContainer/gaugeBarRight
+@onready var leftBar: ProgressBar = $gaugeBarLeft
+@onready var heartBar: ProgressBar = $gaugeBarHeart
+@onready var rightBar: ProgressBar = $gaugeBarRight
 @export var gaugeRatio: float = 0.1
 
 # Called when the node enters the scene tree for the first time.

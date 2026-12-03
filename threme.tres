@@ -58,29 +58,11 @@ bg_color = Color(0.14509805, 0.12156863, 0.32941177, 1)
 font_names = PackedStringArray("Ink Free")
 font_italic = true
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n2snw"]
-content_margin_left = 2.0
-content_margin_top = 2.0
-content_margin_right = 2.0
-content_margin_bottom = 2.0
-bg_color = Color(0.14509805, 0.12156863, 0.32941177, 1)
-corner_radius_top_left = 14
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-corner_detail = 6
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t2dwb"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_37p78"]
-content_margin_left = 2.0
-content_margin_top = 2.0
-content_margin_right = 2.0
-content_margin_bottom = 2.0
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1lu0p"]
 bg_color = Color(0.7411765, 0.09803922, 0.26666668, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-corner_detail = 6
 
 [resource]
 AcceptDialog/constants/buttons_separation = 0
@@ -575,8 +557,8 @@ ProgressBar/colors/font_outline_color = Color(0, 0, 0, 1)
 ProgressBar/constants/outline_size = 0
 ProgressBar/font_sizes/font_size = 16
 ProgressBar/fonts/font = SubResource("SystemFont_e66o3")
-ProgressBar/styles/background = SubResource("StyleBoxFlat_n2snw")
-ProgressBar/styles/fill = SubResource("StyleBoxFlat_37p78")
+ProgressBar/styles/background = SubResource("StyleBoxFlat_t2dwb")
+ProgressBar/styles/fill = SubResource("StyleBoxFlat_1lu0p")
 RichTextLabel/colors/default_color = Color(0, 0, 0, 1)
 RichTextLabel/colors/font_outline_color = Color(0, 0, 0, 1)
 RichTextLabel/colors/font_selected_color = Color(0, 0, 0, 1)

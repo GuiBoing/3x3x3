@@ -34,6 +34,8 @@ script = ExtResource("1_mhkpb")
 [node name="Left" type="Node2D" parent="." unique_id=1746999063]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Left" unique_id=1284486696]
-position = Vector2(306, 477)
+position = Vector2(267, 174)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
+frame = 3
+frame_progress = 1.0

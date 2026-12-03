@@ -10,13 +10,15 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if Input.is_action_just_released("action-right"):
 		print("action-right")
+		#gamer.playAnimationRight();
 		null;
 	if Input.is_action_just_released("action-left"):
 		print("action-left")
-		gamer.playAnimationLeft();
+		#gamer.playAnimationLeft();
 		null;
 	if Input.is_action_just_released("action-heart"):
 		print("action-heart")
+		#gamer.playAnimationHeart();
 		null;
 	pass
 	

@@ -22,10 +22,7 @@ visibility_layer = 4
 position = Vector2(305, 188)
 
 [node name="Hud" parent="." unique_id=1913462821 instance=ExtResource("2_0xm2m")]
-custom_minimum_size = Vector2(640, 30)
-custom_maximum_size = Vector2(640, 30)
-offset_left = -320.0
-offset_right = 320.0
+offset_bottom = 360.0
 size_flags_horizontal = 4
 size_flags_vertical = 8
 script = ExtResource("3_h2yge")
