@@ -3,9 +3,21 @@
 [ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="1_37p78"]
 [ext_resource type="Texture2D" uid="uid://rc1kj3wkhpc4" path="res://UI.png" id="1_64ctp"]
 [ext_resource type="Texture2D" uid="uid://cteod1dkxmch7" path="res://barras3x.png" id="3_8sq4i"]
-[ext_resource type="Texture2D" uid="uid://ddpwh3aaj5x4n" path="res://barras1fundo.png" id="4_1xsix"]
-[ext_resource type="Texture2D" uid="uid://dhyfon1vu6reg" path="res://barras1outline.png" id="5_rftc2"]
-[ext_resource type="Texture2D" uid="uid://38p5rqwwnhu8" path="res://barras1progresso.png" id="6_61f8s"]
+[ext_resource type="Texture2D" uid="uid://cw41eq8vfjtlj" path="res://barras textura/bar2back.png" id="4_g10ll"]
+[ext_resource type="Texture2D" uid="uid://c12b5xodagtvs" path="res://barras textura/bar2out.png" id="5_gpiub"]
+[ext_resource type="Texture2D" uid="uid://2x3g4bmjchef" path="res://barras textura/bar2prog.png" id="6_amv7k"]
+[ext_resource type="Texture2D" uid="uid://cpw70vl2rrgqe" path="res://barras textura/bar3back.png" id="7_1fv7p"]
+[ext_resource type="Texture2D" uid="uid://bsw03kmwyak2k" path="res://barras textura/bar3out.png" id="8_4u2vk"]
+[ext_resource type="Texture2D" uid="uid://1g0vqo1fc1e7" path="res://barras textura/bar3prog.png" id="9_4q17s"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_2d608"]
+load_path = "res://.godot/imported/barras1fundo.png-b809a9b47ae86440bee59960546f4a62.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_w71nf"]
+load_path = "res://.godot/imported/barras1outline.png-53a6567926eb3941844eeaab5563be0d.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_615i1"]
+load_path = "res://.godot/imported/barras1progresso.png-ca1cf41060e780e7b9f3d0bc94fad426.ctex"
 
 [node name="Hud" type="Control" unique_id=1913462821]
 custom_minimum_size = Vector2(640, 360)
@@ -27,16 +39,17 @@ centered = false
 [node name="gaugeBarHeart" type="TextureProgressBar" parent="." unique_id=2091397414]
 custom_minimum_size = Vector2(100, 30)
 layout_mode = 0
-offset_left = 83.0
-offset_top = 298.0
-offset_right = 183.0
-offset_bottom = 359.0
+offset_left = 229.0
+offset_top = 280.0
+offset_right = 329.0
+offset_bottom = 343.0
 theme = ExtResource("1_37p78")
+step = 0.1
 value = 25.0
 fill_mode = 3
-texture_under = ExtResource("4_1xsix")
-texture_over = ExtResource("5_rftc2")
-texture_progress = ExtResource("6_61f8s")
+texture_under = ExtResource("4_g10ll")
+texture_over = ExtResource("5_gpiub")
+texture_progress = ExtResource("6_amv7k")
 
 [node name="gaugeBarRight" type="TextureProgressBar" parent="." unique_id=1057229165]
 custom_minimum_size = Vector2(100, 30)
@@ -46,22 +59,24 @@ offset_top = 298.0
 offset_right = 183.0
 offset_bottom = 359.0
 theme = ExtResource("1_37p78")
-value = 25.0
+step = 0.1
+value = 33.0
 fill_mode = 3
-texture_under = ExtResource("4_1xsix")
-texture_over = ExtResource("5_rftc2")
-texture_progress = ExtResource("6_61f8s")
+texture_under = SubResource("CompressedTexture2D_2d608")
+texture_over = SubResource("CompressedTexture2D_w71nf")
+texture_progress = SubResource("CompressedTexture2D_615i1")
 
 [node name="gaugeBarLeft" type="TextureProgressBar" parent="." unique_id=854150509]
 custom_minimum_size = Vector2(100, 30)
 layout_mode = 0
-offset_left = 83.0
-offset_top = 298.0
-offset_right = 183.0
-offset_bottom = 359.0
+offset_left = 429.0
+offset_top = 304.0
+offset_right = 549.0
+offset_bottom = 365.0
 theme = ExtResource("1_37p78")
-value = 25.0
+step = 0.1
+value = 71.0
 fill_mode = 3
-texture_under = ExtResource("4_1xsix")
-texture_over = ExtResource("5_rftc2")
-texture_progress = ExtResource("6_61f8s")
+texture_under = ExtResource("7_1fv7p")
+texture_over = ExtResource("8_4u2vk")
+texture_progress = ExtResource("9_4q17s")

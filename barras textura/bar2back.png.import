@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dhyfon1vu6reg"
-path="res://.godot/imported/barras1outline.png-53a6567926eb3941844eeaab5563be0d.ctex"
+uid="uid://cw41eq8vfjtlj"
+path="res://.godot/imported/bar2back.png-9b92d842b122fd1d41196681fdcd6f8c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://barras1outline.png"
-dest_files=["res://.godot/imported/barras1outline.png-53a6567926eb3941844eeaab5563be0d.ctex"]
+source_file="res://barras textura/bar2back.png"
+dest_files=["res://.godot/imported/bar2back.png-9b92d842b122fd1d41196681fdcd6f8c.ctex"]
 
 [params]
 

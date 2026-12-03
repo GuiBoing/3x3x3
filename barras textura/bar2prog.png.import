@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ddpwh3aaj5x4n"
-path="res://.godot/imported/barras1fundo.png-b809a9b47ae86440bee59960546f4a62.ctex"
+uid="uid://2x3g4bmjchef"
+path="res://.godot/imported/bar2prog.png-b029403aff342a6199ed4b3364cfbeb2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://barras1fundo.png"
-dest_files=["res://.godot/imported/barras1fundo.png-b809a9b47ae86440bee59960546f4a62.ctex"]
+source_file="res://barras textura/bar2prog.png"
+dest_files=["res://.godot/imported/bar2prog.png-b029403aff342a6199ed4b3364cfbeb2.ctex"]
 
 [params]
 
