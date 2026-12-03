@@ -1,0 +1,5 @@
+{
+    "editor.inlineSuggest.edits.renderSideBySide": "never",
+      "chat.disableAIFeatures": true,
+  "editor.inlineSuggest.enabled": false
+}

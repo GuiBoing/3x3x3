@@ -67,7 +67,7 @@ texture_under = ExtResource("4_g10ll")
 texture_over = ExtResource("5_gpiub")
 texture_progress = ExtResource("6_amv7k")
 
-[node name="gaugeBarRight" type="TextureProgressBar" parent="." unique_id=1057229165]
+[node name="gaugeBarLeft" type="TextureProgressBar" parent="." unique_id=1057229165]
 custom_minimum_size = Vector2(100, 30)
 layout_mode = 0
 offset_left = 83.0
@@ -82,7 +82,7 @@ texture_under = SubResource("CompressedTexture2D_2d608")
 texture_over = SubResource("CompressedTexture2D_w71nf")
 texture_progress = SubResource("CompressedTexture2D_615i1")
 
-[node name="gaugeBarLeft" type="TextureProgressBar" parent="." unique_id=854150509]
+[node name="gaugeBarRight" type="TextureProgressBar" parent="." unique_id=854150509]
 custom_minimum_size = Vector2(100, 30)
 layout_mode = 0
 offset_left = 429.0

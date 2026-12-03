@@ -1,25 +1,20 @@
 extends Node2D
 @onready var gamer = $Gamer;
+@onready var Hud: Hud = $Hud
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	startGame()
 	pass # Repla_ce with function body.
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	if Input.is_action_just_released("action-right"):
-		print("action-right")
-		#gamer.playAnimationRight();
-		null;
-	if Input.is_action_just_released("action-left"):
-		print("action-left")
-		gamer.playAnimationLeft();
-		null;
-	if Input.is_action_just_released("action-heart"):
-		print("action-heart")
-		#gamer.playAnimationHeart();
-		null;
+# change _delta to delta if parameter USED
+func _process(_delta: float) -> void:
+	if Input.is_action_just_released("action-right") && Hud.rightBar.value == 100:
+			execActionRight();
+	if Input.is_action_just_released("action-left") && Hud.leftBar.value == 100:
+			execActionLeft();
+	if Input.is_action_just_released("action-heart") && Hud.heartBar.value == 100:
+			execActionHeart();
 	pass
 	
 func startGame() -> void:
@@ -27,4 +22,18 @@ func startGame() -> void:
 
 	
 	pass
-		
+
+func execActionRight() -> void:
+	gamer.playAnimationRight();
+	Hud.rightBar.value = 0;
+	pass
+
+func execActionLeft() -> void:
+	gamer.playAnimationLeft();
+	Hud.leftBar.value = 0;
+	pass
+
+func execActionHeart() -> void:
+	gamer.playAnimationHeart();
+	Hud.heartBar.value = 0;
+	pass
