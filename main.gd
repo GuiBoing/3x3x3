@@ -21,7 +21,7 @@ func _process(_delta: float) -> void:
 	pass
 	
 func startGame() -> void:
-	print("teste");
+	get_tree().change_scene_to_file("res://main_menu.tscn");
 	Hud.lifeBar.value = 3
 	pass
 

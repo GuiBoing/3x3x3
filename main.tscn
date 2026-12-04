@@ -1,30 +1,81 @@
 [gd_scene format=3 uid="uid://yper7qgiehhi"]
 
-[ext_resource type="Script" uid="uid://v5uj0po0b5io" path="res://main.gd" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://cs0cdtwn5p3s2" path="res://hud.tscn" id="2_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://bvsjin2qjetv4" path="res://gamer.tscn" id="2_lquwl"]
-[ext_resource type="Script" uid="uid://uoq38untnjrt" path="res://hud.gd" id="3_h2yge"]
+[ext_resource type="Script" uid="uid://jhvp8bfv5qf7" path="res://main_menu.gd" id="1_1bvp3"]
+[ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="3_lquwl"]
 [ext_resource type="Texture2D" uid="uid://c3ahmjjtaa07h" path="res://background.png" id="4_1bvp3"]
-[ext_resource type="PackedScene" uid="uid://cfv1cdyfn65e6" path="res://enemy.tscn" id="6_7mycd"]
+[ext_resource type="FontFile" uid="uid://u0q3tpvsq7sr" path="res://addons/alagard.ttf" id="4_7mycd"]
 
-[node name="Main" type="Node2D" unique_id=374771133]
-script = ExtResource("1_ig7tw")
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=2009917142]
-custom_minimum_size = Vector2(640, 360)
-offset_right = 40.0
-offset_bottom = 371.25
-texture = ExtResource("4_1bvp3")
-stretch_mode = 2
-
-[node name="Hud" parent="." unique_id=1913462821 instance=ExtResource("2_0xm2m")]
-offset_bottom = 360.0
+[node name="mainMenu" type="Control" unique_id=1482855822]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 size_flags_horizontal = 4
-size_flags_vertical = 8
-script = ExtResource("3_h2yge")
+script = ExtResource("1_1bvp3")
 
-[node name="Gamer" parent="." unique_id=891148181 instance=ExtResource("2_lquwl")]
-light_mask = 4
-visibility_layer = 4
+[node name="Background" type="Sprite2D" parent="." unique_id=631950351]
+position = Vector2(321, 181)
+texture = ExtResource("4_1bvp3")
 
-[node name="Enemy" parent="." unique_id=1535122514 instance=ExtResource("6_7mycd")]
+[node name="Label" type="Label" parent="." unique_id=2076394118]
+layout_mode = 0
+offset_left = 173.0
+offset_top = 78.0
+offset_right = 467.0
+offset_bottom = 134.0
+theme = ExtResource("3_lquwl")
+theme_override_fonts/font = ExtResource("4_7mycd")
+text = "Kill the Floating Eye Ball"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonStart" type="Button" parent="." unique_id=334318483]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -90.5
+offset_top = -22.0
+offset_right = 90.5
+offset_bottom = 22.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3_lquwl")
+theme_override_colors/font_focus_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_fonts/font = ExtResource("4_7mycd")
+text = "Start"
+
+[node name="ButtonExit" type="Button" parent="." unique_id=2659956]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -89.0
+offset_top = -139.0
+offset_right = 89.0
+offset_bottom = -91.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("3_lquwl")
+theme_override_colors/font_focus_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_fonts/font = ExtResource("4_7mycd")
+text = "Exit"
+
+[connection signal="pressed" from="ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="pressed" from="ButtonExit" to="." method="_on_button_exit_pressed"]

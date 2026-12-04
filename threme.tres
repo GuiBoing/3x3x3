@@ -1,7 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://dbm6mmo7nfxu5"]
 
-[sub_resource type="SystemFont" id="SystemFont_lp1co"]
-font_names = PackedStringArray("Ink Free")
+[ext_resource type="FontFile" uid="uid://u0q3tpvsq7sr" path="res://addons/alagard.ttf" id="1_jcfhw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_64ctp"]
 content_margin_left = 4.0
@@ -38,6 +37,7 @@ expand_margin_bottom = 2.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vbb3f"]
 bg_color = Color(0.7411765, 0.09803922, 0.26666668, 1)
+anti_aliasing = false
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qfte7"]
 bg_color = Color(0.14509805, 0.12156863, 0.32941177, 1)
@@ -45,14 +45,14 @@ bg_color = Color(0.14509805, 0.12156863, 0.32941177, 1)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4dbaj"]
 bg_color = Color(0.7411765, 0.09803922, 0.26666668, 1)
 
-[sub_resource type="SystemFont" id="SystemFont_kclpg"]
-font_names = PackedStringArray("Ink Free")
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5txuc"]
 bg_color = Color(0.14509805, 0.12156863, 0.32941177, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qd1va"]
 bg_color = Color(0.14509805, 0.12156863, 0.32941177, 1)
+
+[sub_resource type="SystemFont" id="SystemFont_kclpg"]
+font_names = PackedStringArray("Ebrima")
 
 [sub_resource type="SystemFont" id="SystemFont_e66o3"]
 font_names = PackedStringArray("Ink Free")
@@ -74,7 +74,7 @@ Button/constants/h_separation = 0
 Button/constants/icon_max_width = 0
 Button/constants/outline_size = 0
 Button/font_sizes/font_size = 16
-Button/fonts/font = SubResource("SystemFont_lp1co")
+Button/fonts/font = ExtResource("1_jcfhw")
 Button/styles/disabled = SubResource("StyleBoxFlat_64ctp")
 Button/styles/focus = SubResource("StyleBoxFlat_8sq4i")
 Button/styles/hover = SubResource("StyleBoxFlat_vbb3f")
@@ -423,7 +423,7 @@ Label/constants/shadow_offset_x = 0
 Label/constants/shadow_offset_y = 0
 Label/constants/shadow_outline_size = 0
 Label/font_sizes/font_size = 16
-Label/fonts/font = SubResource("SystemFont_kclpg")
+Label/fonts/font = ExtResource("1_jcfhw")
 Label/styles/focus = SubResource("StyleBoxFlat_5txuc")
 Label/styles/normal = SubResource("StyleBoxFlat_qd1va")
 LineEdit/colors/caret_color = Color(0, 0, 0, 1)
@@ -777,8 +777,8 @@ Tree/constants/scrollbar_v_separation = 0
 Tree/constants/v_separation = 0
 Tree/font_sizes/font_size = 16
 Tree/font_sizes/title_button_font_size = 16
-Tree/fonts/font = SubResource("SystemFont_kclpg")
-Tree/fonts/title_button_font = SubResource("SystemFont_kclpg")
+Tree/fonts/font = ExtResource("1_jcfhw")
+Tree/fonts/title_button_font = ExtResource("1_jcfhw")
 Tree/icons/arrow = null
 Tree/icons/arrow_collapsed = null
 Tree/icons/arrow_collapsed_mirrored = null
