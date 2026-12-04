@@ -1,26 +1,83 @@
 [gd_scene format=3 uid="uid://bvsjin2qjetv4"]
 
 [ext_resource type="Script" uid="uid://ds1ctgypnq5hn" path="res://gamer.gd" id="1_mhkpb"]
-[ext_resource type="Texture2D" uid="uid://csy5in13qwsg2" path="res://icon.svg" id="2_5q3ya"]
-[ext_resource type="Texture2D" uid="uid://cwv0mddgjbtro" path="res://internet-JR.png" id="2_6jyot"]
+[ext_resource type="Texture2D" uid="uid://hbq55gergdn3" path="res://attackanimation/attack1.png" id="2_2fu6n"]
+[ext_resource type="Texture2D" uid="uid://fo0oku1rwngo" path="res://attackheart/heart1.png" id="2_v4afm"]
+[ext_resource type="Texture2D" uid="uid://dd2oljcfy0qvf" path="res://attackheart/heart2.png" id="3_2fu6n"]
+[ext_resource type="Texture2D" uid="uid://bmkvlywbcv10c" path="res://attackanimation/attack2.png" id="3_5csb7"]
+[ext_resource type="Texture2D" uid="uid://duqvj1ucfgq3f" path="res://attackanimation/attack3.png" id="4_1jobj"]
+[ext_resource type="Texture2D" uid="uid://1tsq458gxdkw" path="res://attackheart/heart3.png" id="4_5csb7"]
+[ext_resource type="Texture2D" uid="uid://bgu5dp6u6kfn2" path="res://attackheart/heart4.png" id="5_1jobj"]
+[ext_resource type="Texture2D" uid="uid://bbj37c6ci42j2" path="res://attackanimation/attack4.png" id="5_qosvc"]
+[ext_resource type="Texture2D" uid="uid://cui8t70gy2e7k" path="res://attackanimation/attack5.png" id="6_eb3es"]
+[ext_resource type="Texture2D" uid="uid://bshw4xhwtm8tm" path="res://attackheart/heart5.png" id="6_qosvc"]
+[ext_resource type="Texture2D" uid="uid://cnwhlmuqg45wg" path="res://attackheart/heart6.png" id="7_eb3es"]
+[ext_resource type="Texture2D" uid="uid://bxfe3mhmn63fy" path="res://attackanimation/attack6.png" id="7_u7jr8"]
+[ext_resource type="Texture2D" uid="uid://c1umlw24l7bgi" path="res://attackanimation/attack7.png" id="8_gncpw"]
+[ext_resource type="Texture2D" uid="uid://d1bhs7ufkshgi" path="res://attackheart/heart7.png" id="8_u7jr8"]
+[ext_resource type="Texture2D" uid="uid://b61m7m8b252aa" path="res://attackanimation/attack8.png" id="9_edlmc"]
+[ext_resource type="Texture2D" uid="uid://bd7kb7u24st3s" path="res://attackheart/heart8.png" id="9_gncpw"]
+[ext_resource type="Texture2D" uid="uid://ddllyh1ec4h81" path="res://attackanimation/attack9.png" id="10_7mcrh"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_m2va7"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_5q3ya")
+"texture": ExtResource("2_2fu6n")
 }, {
 "duration": 1.0,
-"texture": ExtResource("2_6jyot")
+"texture": ExtResource("3_5csb7")
 }, {
 "duration": 1.0,
-"texture": ExtResource("2_5q3ya")
+"texture": ExtResource("4_1jobj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_qosvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_eb3es")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_u7jr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_gncpw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_edlmc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7mcrh")
 }],
 "loop": 0,
 "name": &"GENERIC",
 "speed": 5.0
 }, {
-"frames": [],
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_v4afm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2fu6n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5csb7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1jobj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_qosvc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_eb3es")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_u7jr8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gncpw")
+}],
 "loop": 1,
 "name": &"new_animation",
 "speed": 5.0
@@ -33,22 +90,21 @@ script = ExtResource("1_mhkpb")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Left" unique_id=1284486696]
 position = Vector2(169, 201)
-scale = Vector2(0.38621444, 0.32596686)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
+frame_progress = 1.0
 
 [node name="Right" type="Node2D" parent="." unique_id=1670875105]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Right" unique_id=125141180]
-position = Vector2(483, 218.99998)
-scale = Vector2(0.38621444, 0.32596686)
+position = Vector2(464, 194)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
+flip_h = true
 
 [node name="Heart" type="Node2D" parent="." unique_id=901230682]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Heart" unique_id=606622671]
-position = Vector2(302, 250.99998)
-scale = Vector2(0.38621444, 0.32596686)
+position = Vector2(316, 288)
 sprite_frames = SubResource("SpriteFrames_m2va7")
-animation = &"GENERIC"
+animation = &"new_animation"

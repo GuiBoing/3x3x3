@@ -33,6 +33,6 @@ func playAnimationRight() -> void:
 func playAnimationHeart() -> void:
 	#heartSprite.show();
 	if !heartSprite.is_playing():
-		heartSprite.play("GENERIC");
+		heartSprite.play("new_animation");
 	#heartSprite.hide();
 	pass
