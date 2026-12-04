@@ -21,7 +21,7 @@ func _process(_delta: float) -> void:
 	pass
 	
 func startGame() -> void:
-	get_tree().change_scene_to_file("res://main_menu.tscn");
+	print("carreguei no main")
 	Hud.lifeBar.value = 3
 	pass
 
@@ -42,5 +42,4 @@ func execActionLeft() -> void:
 func execActionHeart() -> void:
 	gamer.playAnimationHeart();
 	Hud.heartBar.value = 0;
-	Hud.lifeBar.value -= 1;
 	pass

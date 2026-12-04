@@ -32,7 +32,7 @@ script = ExtResource("1_mhkpb")
 [node name="Left" type="Node2D" parent="." unique_id=1746999063]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Left" unique_id=1284486696]
-position = Vector2(169, 201)
+position = Vector2(129, 221.99998)
 scale = Vector2(0.38621444, 0.32596686)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
@@ -48,7 +48,7 @@ animation = &"GENERIC"
 [node name="Heart" type="Node2D" parent="." unique_id=901230682]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Heart" unique_id=606622671]
-position = Vector2(302, 250.99998)
+position = Vector2(318, 271.99997)
 scale = Vector2(0.38621444, 0.32596686)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"

@@ -1,14 +1,15 @@
 [gd_scene format=3 uid="uid://cfv1cdyfn65e6"]
 
 [ext_resource type="Script" uid="uid://pisrrqipeh4n" path="res://enemy.gd" id="1_otto8"]
-[ext_resource type="Texture2D" path="res://enemies/eyenemy.png" id="3_qi2p4"]
+[ext_resource type="Texture2D" uid="uid://osg1poklwnjt" path="res://eyenemy.png" id="3_qi2p4"]
+[ext_resource type="Texture2D" uid="uid://kdqxrsmispl" path="res://barras3xfundo1.png" id="4_iifgy"]
 [ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="20_8q82m"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_t2dwb"]
 
 [sub_resource type="Animation" id="Animation_qi2p4"]
 resource_name = "EnemyAttack"
-length = 3.2
+length = 2.46
 step = 0.2
 tracks/0/type = "bezier"
 tracks/0/imported = false
@@ -204,11 +205,7 @@ _data = {
 &"RESET": SubResource("Animation_epg4t")
 }
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_8q82m"]
-
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_epc7x"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_o7rgc"]
 
 [node name="Enemy" type="Node2D" unique_id=1535122514]
 script = ExtResource("1_otto8")
@@ -234,17 +231,16 @@ texture = ExtResource("3_qi2p4")
 offset = Vector2(0, 27.41)
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=292726662]
-custom_minimum_size = Vector2(100, 30)
-offset_left = 176.0
-offset_top = 34.0
-offset_right = 276.0
-offset_bottom = 95.0
+offset_left = 257.0
+offset_top = 19.0
+offset_right = 350.0
+offset_bottom = 94.0
+scale = Vector2(0.3, 0.3)
 theme = ExtResource("20_8q82m")
 step = 0.1
 value = 33.0
-fill_mode = 3
-texture_under = SubResource("CompressedTexture2D_8q82m")
+fill_mode = 4
 texture_over = SubResource("CompressedTexture2D_epc7x")
-texture_progress = SubResource("CompressedTexture2D_o7rgc")
+texture_progress = ExtResource("4_iifgy")
 
 [connection signal="animation_finished" from="animated" to="." method="_on_animated_animation_finished"]
