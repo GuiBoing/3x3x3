@@ -48,12 +48,24 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("10_7mcrh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_edlmc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_gncpw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2fu6n")
 }],
 "loop": 0,
 "name": &"GENERIC",
-"speed": 5.0
+"speed": 8.0
 }, {
 "frames": [{
+"duration": 1.0,
+"texture": null
+}, {
 "duration": 1.0,
 "texture": ExtResource("2_v4afm")
 }, {
@@ -77,10 +89,13 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("9_gncpw")
+}, {
+"duration": 1.0,
+"texture": null
 }],
-"loop": 1,
+"loop": 0,
 "name": &"new_animation",
-"speed": 5.0
+"speed": 8.0
 }]
 
 [node name="Gamer" type="Node2D" unique_id=891148181]
@@ -92,6 +107,7 @@ script = ExtResource("1_mhkpb")
 position = Vector2(169, 201)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
+frame = 11
 frame_progress = 1.0
 
 [node name="Right" type="Node2D" parent="." unique_id=1670875105]
@@ -100,6 +116,8 @@ frame_progress = 1.0
 position = Vector2(464, 194)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
+frame = 11
+frame_progress = 1.0
 flip_h = true
 
 [node name="Heart" type="Node2D" parent="." unique_id=901230682]
@@ -108,3 +126,5 @@ flip_h = true
 position = Vector2(316, 288)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"new_animation"
+frame = 9
+frame_progress = 1.0
