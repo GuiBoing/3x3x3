@@ -33,23 +33,18 @@ func endGame() -> void:
 
 func execActionRight() -> void:
 	gamer.playAnimationRight();
+	Enemy.takeDamage();
 	Hud.rightBar.value = 0;
-	Enemy.en_actual_hp -=1;
 	pass
 
 func execActionLeft() -> void:
 	gamer.playAnimationLeft();
+	Enemy.takeDamage();
 	Hud.leftBar.value = 0;
-	Enemy.en_actual_hp -=1;
 	pass
 
 func execActionHeart() -> void:
 	gamer.playAnimationHeart();
 	Hud.heartBar.value = 0;
-	# Enemy.animation.pl
-	pass
-
-
-func EnemyKilled():
-	get_tree().change_scene_to_file("res://main_menu.tscn");
+	Enemy.stun();
 	pass
