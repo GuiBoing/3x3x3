@@ -1,5 +1,6 @@
 extends Node2D
 @onready var Hud = get_parent().get_node("Hud")
+@onready var Main = get_parent()
 
 enum SIDE {
 	LEFT,
@@ -18,6 +19,7 @@ enum SIDE {
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	print(Main)
 	animation.play("EnemyIdle");
 	gauge.value = 0;
 	gauge.max_value = 100;
@@ -27,41 +29,31 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame. remove underscore _ from DELTA if used 
 func _process(_delta: float) -> void:
 	label_hp.text = "%s/%s" % [en_actual_hp, en_total_hp]
-	if (Hud.rightBar.value + Hud.leftBar.value + Hud.heartBar.value) >= 125 && gauge.value == 100:
-		var rngAtk = randf();
-		if rngAtk < 0.44:
-			attack(SIDE.LEFT)
-		elif rngAtk >= 0.44 && rngAtk <= 0.88:
-			attack(SIDE.RIGHT)
-		else:
-			attack(SIDE.CENTER)
-	else:
-		gauge.value += gaugeEnemyRatio;
-
+	
+	if en_actual_hp <= 0:
+		Main.EnemyKilled();
+	gauge.value += gaugeEnemyRatio;
 	pass
 
 
 func attack(side: SIDE):
-	gauge.value = 0;
-	match side:
-		SIDE.LEFT:
-			print("Attacking left")
-			animation.play("EnemyAttack")
-			
-			
-		SIDE.RIGHT:
-			print("Attacking right")
-			animation.play("EnemyAttack")
-			
-			
-		SIDE.CENTER:
-			print("Attacking center")
-			animation.play("EnemyAttack")
-			
-			
-	await get_tree().create_timer(1.8).timeout
-	Hud.lifeBar.value -= 1;
-	await animation.animation_finished
-	animation.play("EnemyIdle");
+	if (Hud.rightBar.value + Hud.leftBar.value + Hud.heartBar.value) >= 125 && gauge.value == 100:
+		match side:
+			SIDE.LEFT:
+				print("Attacking left")
+				animation.play("EnemyAttack")
+
+			SIDE.RIGHT:
+				print("Attacking right")
+				animation.play("EnemyAttack")
+
+			SIDE.CENTER:
+				print("Attacking center")
+				animation.play("EnemyAttack")
+		await get_tree().create_timer(1.5).timeout
+		Hud.lifeBar.value -= 1;
+		gauge.value = 0;
+		await get_tree().create_timer(0.9).timeout
+		animation.play("EnemyIdle");
 
 	pass
