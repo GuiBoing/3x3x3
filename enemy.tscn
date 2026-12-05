@@ -1,11 +1,15 @@
 [gd_scene format=3 uid="uid://cfv1cdyfn65e6"]
 
 [ext_resource type="Script" uid="uid://pisrrqipeh4n" path="res://enemy.gd" id="1_otto8"]
-[ext_resource type="Texture2D" uid="uid://osg1poklwnjt" path="res://eyenemy.png" id="3_qi2p4"]
+[ext_resource type="Texture2D" uid="uid://m5urvmpxjqmy" path="res://eyenemy/eyenemy1.png" id="3_wujgv"]
+[ext_resource type="Texture2D" uid="uid://hgu17tt4vwe8" path="res://eyenemy/eyenemy5.png" id="4_hb8ge"]
 [ext_resource type="Texture2D" uid="uid://kdqxrsmispl" path="res://barras3xfundo1.png" id="4_iifgy"]
+[ext_resource type="Texture2D" uid="uid://cms35db7ovhqt" path="res://eyenemy/eyenemy6.png" id="5_e1ltt"]
+[ext_resource type="Texture2D" uid="uid://dahvgu6rt2vmv" path="res://eyenemy/eyenemy3.png" id="6_dxifv"]
 [ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="20_8q82m"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_t2dwb"]
+font_color = Color(0.7411765, 0.09803922, 0.26666668, 1)
 
 [sub_resource type="Animation" id="Animation_qi2p4"]
 resource_name = "EnemyAttack"
@@ -150,6 +154,20 @@ tracks/2/keys = {
 "points": PackedFloat32Array(),
 "times": PackedFloat32Array()
 }
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("animated/eyenemy")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.06),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"hurt", 1.0, false],
+"method": &"play"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_iifgy"]
 resource_name = "EnemyIdle"
@@ -203,6 +221,20 @@ tracks/3/keys = {
 "method": &"attack"
 }]
 }
+tracks/4/type = "method"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("animated/eyenemy")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"basic", 1.0, false],
+"method": &"play"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_epg4t"]
 length = 0.001
@@ -249,6 +281,194 @@ _data = {
 &"RESET": SubResource("Animation_epg4t")
 }
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_d0u6y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hb8ge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}],
+"loop": 1,
+"name": &"basic",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dxifv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hb8ge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dxifv")
+}],
+"loop": 1,
+"name": &"hurt",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hb8ge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}],
+"loop": 1,
+"name": &"basic",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_wujgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dxifv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hb8ge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e1ltt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dxifv")
+}],
+"loop": 1,
+"name": &"hurt",
+"speed": 5.0
+}]
+
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_epc7x"]
 
 [node name="Enemy" type="Node2D" unique_id=1535122514]
@@ -269,10 +489,20 @@ vertical_alignment = 1
 libraries/ = SubResource("AnimationLibrary_3yqyl")
 autoplay = &"EnemyIdle"
 
-[node name="eyenemy" type="Sprite2D" parent="animated" unique_id=1890329687]
+[node name="eyenemy" type="AnimatedSprite2D" parent="animated" unique_id=1441204241]
 position = Vector2(307, 111)
-texture = ExtResource("3_qi2p4")
+sprite_frames = SubResource("SpriteFrames_d0u6y")
+animation = &"basic"
+frame_progress = 0.7642092
 offset = Vector2(0, 27.41)
+
+[node name="eyenemated" type="AnimatedSprite2D" parent="animated" unique_id=1922171823]
+visible = false
+position = Vector2(310, 98)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"hurt"
+frame_progress = 0.24559176
+offset = Vector2(0, 27.4)
 
 [node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=292726662]
 offset_left = 257.0
