@@ -43,8 +43,14 @@ texture = ExtResource("8_iotk1")
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yf5fn"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_w44g7"]
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8uw0o"]
 texture = ExtResource("9_w44g7")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cm266"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g8g3n"]
 
 [sub_resource type="Animation" id="Animation_w44g7"]
 resource_name = "eye title"
@@ -216,7 +222,10 @@ offset_right = 552.0
 offset_bottom = 119.0
 theme_override_styles/normal = SubResource("StyleBoxTexture_57qmd")
 theme_override_styles/pressed = SubResource("StyleBoxEmpty_yf5fn")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_w44g7")
 theme_override_styles/hover = SubResource("StyleBoxTexture_8uw0o")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_cm266")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_g8g3n")
 icon = ExtResource("12_j5v2v")
 icon_alignment = 1
 
@@ -240,4 +249,5 @@ texture = ExtResource("13_iotk1")
 
 [connection signal="pressed" from="ButtonExit" to="." method="_on_button_exit_pressed"]
 [connection signal="pressed" from="ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="button_down" from="ButtonTitle" to="." method="_on_button_title_button_down"]
 [connection signal="pressed" from="ButtonTitle" to="." method="_on_button_title_pressed"]

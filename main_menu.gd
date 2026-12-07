@@ -25,3 +25,7 @@ func _on_button_exit_pressed() -> void:
 	
 func _on_button_title_pressed():
 	get_node("AnimationPlayer/AnimatedSprite2D").play("eyeopen")
+
+
+func _on_button_title_button_down() -> void:
+	$ButtonTitle.visible = false
