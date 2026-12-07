@@ -5,10 +5,19 @@
 [ext_resource type="Texture2D" uid="uid://c3ahmjjtaa07h" path="res://background.png" id="2_jix8l"]
 [ext_resource type="FontFile" uid="uid://u0q3tpvsq7sr" path="res://addons/alagard.ttf" id="3_jix8l"]
 [ext_resource type="Texture2D" uid="uid://dvi4bb2a3rd2b" path="res://barras textura/barramenu/killprog.png" id="5_0o4t1"]
+[ext_resource type="Texture2D" uid="uid://b78x0x2jtn4dn" path="res://barras textura/barramenu/dieback.png" id="6_j5v2v"]
+[ext_resource type="Texture2D" uid="uid://dteswndcqicx8" path="res://barras textura/barramenu/dieprog.png" id="7_iotk1"]
 [ext_resource type="Texture2D" uid="uid://ce5aeowigky0i" path="res://barras textura/barramenu/killback.png" id="7_j5v2v"]
 [ext_resource type="Texture2D" uid="uid://h7kgaswq547m" path="res://barras textura/barramenu/killtext.png" id="8_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://fuihk8dti0iq" path="res://barras textura/barramenu/dietext.png" id="8_w44g7"]
 [ext_resource type="Texture2D" uid="uid://dekrnmn3bbnu" path="res://barras textura/barramenu/titleprog.png" id="9_w44g7"]
 [ext_resource type="Texture2D" uid="uid://dly27blcb61gq" path="res://barras textura/barramenu/titleouter.png" id="10_cm266"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0o4t1"]
+texture = ExtResource("6_j5v2v")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dy7ct"]
+texture = ExtResource("7_iotk1")
 
 [sub_resource type="Theme" id="Theme_kw6sj"]
 
@@ -19,6 +28,8 @@ font_color = Color(0.7411765, 0.09803922, 0.26666668, 1)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8qtwp"]
 texture = ExtResource("7_j5v2v")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0o4t1"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcfhw"]
 texture = ExtResource("5_0o4t1")
@@ -77,10 +88,10 @@ anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = 30.0
-offset_top = -159.0
-offset_right = 208.0
-offset_bottom = -111.0
+offset_left = 38.0
+offset_top = -145.0
+offset_right = 126.0
+offset_bottom = -59.0
 grow_horizontal = 2
 grow_vertical = 0
 theme = ExtResource("1_06t4h")
@@ -90,7 +101,10 @@ theme_override_colors/font_hover_color = Color(0.40392157, 0.44705883, 0.6627451
 theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
 theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
 theme_override_fonts/font = ExtResource("3_jix8l")
-text = "Exit"
+theme_override_styles/normal = SubResource("StyleBoxTexture_0o4t1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dy7ct")
+icon = ExtResource("8_w44g7")
+icon_alignment = 1
 
 [node name="Label2" type="Label" parent="." unique_id=433098013]
 layout_mode = 0
@@ -114,9 +128,9 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -190.0
-offset_top = 43.0
-offset_right = -74.0
+offset_left = -155.0
+offset_top = 1.0
+offset_right = -39.0
 offset_bottom = 100.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -128,6 +142,7 @@ theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0
 theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
 theme_override_fonts/font = ExtResource("3_jix8l")
 theme_override_styles/normal = SubResource("StyleBoxTexture_8qtwp")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_0o4t1")
 theme_override_styles/hover = SubResource("StyleBoxTexture_jcfhw")
 icon = ExtResource("8_dy7ct")
 
