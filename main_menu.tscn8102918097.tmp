@@ -1,0 +1,242 @@
+[gd_scene format=3 uid="uid://c11gn1e4nvpeo"]
+
+[ext_resource type="Theme" uid="uid://dbm6mmo7nfxu5" path="res://threme.tres" id="1_06t4h"]
+[ext_resource type="Script" uid="uid://jhvp8bfv5qf7" path="res://main_menu.gd" id="1_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://c3ahmjjtaa07h" path="res://background.png" id="2_jix8l"]
+[ext_resource type="FontFile" uid="uid://u0q3tpvsq7sr" path="res://addons/alagard.ttf" id="3_jix8l"]
+[ext_resource type="Texture2D" uid="uid://dvi4bb2a3rd2b" path="res://barras textura/barramenu/killprog.png" id="5_0o4t1"]
+[ext_resource type="Texture2D" uid="uid://b78x0x2jtn4dn" path="res://barras textura/barramenu/dieback.png" id="6_j5v2v"]
+[ext_resource type="Texture2D" uid="uid://dteswndcqicx8" path="res://barras textura/barramenu/dieprog.png" id="7_iotk1"]
+[ext_resource type="Texture2D" uid="uid://ce5aeowigky0i" path="res://barras textura/barramenu/killback.png" id="7_j5v2v"]
+[ext_resource type="Texture2D" uid="uid://h7kgaswq547m" path="res://barras textura/barramenu/killtext.png" id="8_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://oqvcotm0pc1k" path="res://barras textura/barramenu/titleback.png" id="8_iotk1"]
+[ext_resource type="Texture2D" uid="uid://fuihk8dti0iq" path="res://barras textura/barramenu/dietext.png" id="8_w44g7"]
+[ext_resource type="Texture2D" uid="uid://dekrnmn3bbnu" path="res://barras textura/barramenu/titleprog.png" id="9_w44g7"]
+[ext_resource type="Texture2D" uid="uid://b67ai7fsq1jsu" path="res://barras textura/barramenu/titletext.png" id="12_j5v2v"]
+[ext_resource type="Texture2D" uid="uid://cafcabu0w8drr" path="res://barras textura/barramenu/eyeopentitle.png" id="13_iotk1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0o4t1"]
+texture = ExtResource("6_j5v2v")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g4v7s"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dy7ct"]
+texture = ExtResource("7_iotk1")
+
+[sub_resource type="Theme" id="Theme_kw6sj"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_7mcrh"]
+font = ExtResource("3_jix8l")
+font_size = 10
+font_color = Color(0.7411765, 0.09803922, 0.26666668, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8qtwp"]
+texture = ExtResource("7_j5v2v")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0o4t1"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcfhw"]
+texture = ExtResource("5_0o4t1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_57qmd"]
+texture = ExtResource("8_iotk1")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yf5fn"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8uw0o"]
+texture = ExtResource("9_w44g7")
+
+[sub_resource type="Animation" id="Animation_w44g7"]
+resource_name = "eye title"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cm266"]
+_data = {
+&"eye title": SubResource("Animation_w44g7")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8g3n"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(0, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8u0te"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(88, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oiatc"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(176, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mg3m2"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(264, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ojb7r"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(352, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e5qqf"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(440, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bbuq"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(528, 0, 88, 49)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8g3n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8u0te")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oiatc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mg3m2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ojb7r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e5qqf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bbuq")
+}],
+"loop": 1,
+"name": &"eyeopen",
+"speed": 7.0
+}]
+
+[node name="mainMenu" type="Control" unique_id=1482855822]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_right = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+script = ExtResource("1_fu7sn")
+
+[node name="background" type="TextureRect" parent="." unique_id=1823446656]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -2.0
+offset_right = -1.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_jix8l")
+expand_mode = 2
+
+[node name="ButtonExit" type="Button" parent="." unique_id=2659956]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 38.0
+offset_top = -145.0
+offset_right = 126.0
+offset_bottom = -59.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("1_06t4h")
+theme_override_colors/font_focus_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_fonts/font = ExtResource("3_jix8l")
+theme_override_styles/normal = SubResource("StyleBoxTexture_0o4t1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_g4v7s")
+theme_override_styles/hover = SubResource("StyleBoxTexture_dy7ct")
+icon = ExtResource("8_w44g7")
+icon_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=433098013]
+layout_mode = 0
+offset_left = 392.0
+offset_top = 121.0
+offset_right = 600.0
+offset_bottom = 178.0
+theme = SubResource("Theme_kw6sj")
+theme_type_variation = &"semfundo"
+text = "A or Click1 for left action
+D or Click2 for right action
+S or Space for heart action"
+label_settings = SubResource("LabelSettings_7mcrh")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ButtonStart" type="Button" parent="." unique_id=334318483]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -155.0
+offset_top = 1.0
+offset_right = -39.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_06t4h")
+theme_override_colors/font_focus_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
+theme_override_fonts/font = ExtResource("3_jix8l")
+theme_override_styles/normal = SubResource("StyleBoxTexture_8qtwp")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_0o4t1")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jcfhw")
+icon = ExtResource("8_dy7ct")
+
+[node name="ButtonTitle" type="Button" parent="." unique_id=604415585]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 47.0
+offset_right = 552.0
+offset_bottom = 119.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_57qmd")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_yf5fn")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8uw0o")
+icon = ExtResource("12_j5v2v")
+icon_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=21263422]
+root_node = NodePath("../TextureRect")
+libraries/ = SubResource("AnimationLibrary_cm266")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimationPlayer" unique_id=724680880]
+position = Vector2(295, 88)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1672029368]
+visible = false
+layout_mode = 0
+offset_left = 93.0
+offset_top = 66.0
+offset_right = 709.0
+offset_bottom = 115.0
+texture = ExtResource("13_iotk1")
+
+[connection signal="pressed" from="ButtonExit" to="." method="_on_button_exit_pressed"]
+[connection signal="pressed" from="ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="pressed" from="ButtonTitle" to="." method="_on_button_title_pressed"]

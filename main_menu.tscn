@@ -9,12 +9,16 @@
 [ext_resource type="Texture2D" uid="uid://dteswndcqicx8" path="res://barras textura/barramenu/dieprog.png" id="7_iotk1"]
 [ext_resource type="Texture2D" uid="uid://ce5aeowigky0i" path="res://barras textura/barramenu/killback.png" id="7_j5v2v"]
 [ext_resource type="Texture2D" uid="uid://h7kgaswq547m" path="res://barras textura/barramenu/killtext.png" id="8_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://oqvcotm0pc1k" path="res://barras textura/barramenu/titleback.png" id="8_iotk1"]
 [ext_resource type="Texture2D" uid="uid://fuihk8dti0iq" path="res://barras textura/barramenu/dietext.png" id="8_w44g7"]
 [ext_resource type="Texture2D" uid="uid://dekrnmn3bbnu" path="res://barras textura/barramenu/titleprog.png" id="9_w44g7"]
-[ext_resource type="Texture2D" uid="uid://dly27blcb61gq" path="res://barras textura/barramenu/titleouter.png" id="10_cm266"]
+[ext_resource type="Texture2D" uid="uid://b67ai7fsq1jsu" path="res://barras textura/barramenu/titletext.png" id="12_j5v2v"]
+[ext_resource type="Texture2D" uid="uid://cafcabu0w8drr" path="res://barras textura/barramenu/eyeopentitle.png" id="13_iotk1"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0o4t1"]
 texture = ExtResource("6_j5v2v")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g4v7s"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_dy7ct"]
 texture = ExtResource("7_iotk1")
@@ -33,6 +37,84 @@ texture = ExtResource("7_j5v2v")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jcfhw"]
 texture = ExtResource("5_0o4t1")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_57qmd"]
+texture = ExtResource("8_iotk1")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yf5fn"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8uw0o"]
+texture = ExtResource("9_w44g7")
+
+[sub_resource type="Animation" id="Animation_w44g7"]
+resource_name = "eye title"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_cm266"]
+_data = {
+&"eye title": SubResource("Animation_w44g7")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g8g3n"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(0, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8u0te"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(88, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oiatc"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(176, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mg3m2"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(264, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ojb7r"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(352, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e5qqf"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(440, 0, 88, 49)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bbuq"]
+atlas = ExtResource("13_iotk1")
+region = Rect2(528, 0, 88, 49)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g8g3n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8u0te")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oiatc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mg3m2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ojb7r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e5qqf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bbuq")
+}],
+"loop": 0,
+"name": &"eyeopen",
+"speed": 7.0
+}]
 
 [node name="mainMenu" type="Control" unique_id=1482855822]
 layout_mode = 3
@@ -60,27 +142,6 @@ grow_vertical = 2
 texture = ExtResource("2_jix8l")
 expand_mode = 2
 
-[node name="Titleprog" type="NinePatchRect" parent="." unique_id=555885735]
-layout_mode = 0
-offset_left = 138.0
-offset_top = 53.0
-offset_right = 567.0
-offset_bottom = 125.0
-texture = ExtResource("9_w44g7")
-
-[node name="Label" type="Label" parent="Titleprog" unique_id=2076394118]
-visible = false
-layout_mode = 0
-offset_left = 150.0
-offset_top = -23.0
-offset_right = 444.0
-offset_bottom = 33.0
-theme = ExtResource("1_06t4h")
-theme_override_fonts/font = ExtResource("3_jix8l")
-text = "Endless Floating Eye"
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="ButtonExit" type="Button" parent="." unique_id=2659956]
 layout_mode = 1
 anchors_preset = 7
@@ -102,6 +163,7 @@ theme_override_colors/font_hover_pressed_color = Color(0.40392157, 0.44705883, 0
 theme_override_colors/icon_pressed_color = Color(0.40392157, 0.44705883, 0.6627451, 1)
 theme_override_fonts/font = ExtResource("3_jix8l")
 theme_override_styles/normal = SubResource("StyleBoxTexture_0o4t1")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_g4v7s")
 theme_override_styles/hover = SubResource("StyleBoxTexture_dy7ct")
 icon = ExtResource("8_w44g7")
 icon_alignment = 1
@@ -146,13 +208,36 @@ theme_override_styles/pressed = SubResource("StyleBoxEmpty_0o4t1")
 theme_override_styles/hover = SubResource("StyleBoxTexture_jcfhw")
 icon = ExtResource("8_dy7ct")
 
-[node name="Titleouter" type="TextureRect" parent="." unique_id=1363245749]
+[node name="ButtonTitle" type="Button" parent="." unique_id=604415585]
 layout_mode = 0
-offset_left = 136.0
-offset_top = 54.0
-offset_right = 565.0
-offset_bottom = 126.0
-texture = ExtResource("10_cm266")
+offset_left = 123.0
+offset_top = 47.0
+offset_right = 552.0
+offset_bottom = 119.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_57qmd")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_yf5fn")
+theme_override_styles/hover = SubResource("StyleBoxTexture_8uw0o")
+icon = ExtResource("12_j5v2v")
+icon_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=21263422]
+root_node = NodePath("../TextureRect")
+libraries/ = SubResource("AnimationLibrary_cm266")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="AnimationPlayer" unique_id=724680880]
+position = Vector2(295, 88)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+autoplay = "default"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1672029368]
+visible = false
+layout_mode = 0
+offset_left = 93.0
+offset_top = 66.0
+offset_right = 709.0
+offset_bottom = 115.0
+texture = ExtResource("13_iotk1")
 
 [connection signal="pressed" from="ButtonExit" to="." method="_on_button_exit_pressed"]
 [connection signal="pressed" from="ButtonStart" to="." method="_on_button_start_pressed"]
+[connection signal="pressed" from="ButtonTitle" to="." method="_on_button_title_pressed"]
