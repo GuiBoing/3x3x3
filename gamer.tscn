@@ -8,7 +8,6 @@
 [ext_resource type="Texture2D" uid="uid://duqvj1ucfgq3f" path="res://attackanimation/attack3.png" id="4_1jobj"]
 [ext_resource type="Texture2D" uid="uid://1tsq458gxdkw" path="res://attackheart/heart3.png" id="4_5csb7"]
 [ext_resource type="Texture2D" uid="uid://bgu5dp6u6kfn2" path="res://attackheart/heart4.png" id="5_1jobj"]
-[ext_resource type="Texture2D" uid="uid://bbj37c6ci42j2" path="res://attackanimation/attack4.png" id="5_qosvc"]
 [ext_resource type="Texture2D" uid="uid://cui8t70gy2e7k" path="res://attackanimation/attack5.png" id="6_eb3es"]
 [ext_resource type="Texture2D" uid="uid://bshw4xhwtm8tm" path="res://attackheart/heart5.png" id="6_qosvc"]
 [ext_resource type="Texture2D" uid="uid://cnwhlmuqg45wg" path="res://attackheart/heart6.png" id="7_eb3es"]
@@ -32,12 +31,6 @@ animations = [{
 "texture": ExtResource("4_1jobj")
 }, {
 "duration": 1.0,
-"texture": ExtResource("5_qosvc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_eb3es")
-}, {
-"duration": 1.0,
 "texture": ExtResource("7_u7jr8")
 }, {
 "duration": 1.0,
@@ -50,17 +43,20 @@ animations = [{
 "texture": ExtResource("10_7mcrh")
 }, {
 "duration": 1.0,
-"texture": ExtResource("9_edlmc")
+"texture": ExtResource("8_gncpw")
 }, {
 "duration": 1.0,
-"texture": ExtResource("8_gncpw")
+"texture": ExtResource("6_eb3es")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1jobj")
 }, {
 "duration": 1.0,
 "texture": ExtResource("2_2fu6n")
 }],
 "loop": 0,
 "name": &"GENERIC",
-"speed": 8.0
+"speed": 14.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -107,7 +103,7 @@ script = ExtResource("1_mhkpb")
 position = Vector2(169, 201)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
-frame = 11
+frame = 10
 frame_progress = 1.0
 
 [node name="Right" type="Node2D" parent="." unique_id=1670875105]
@@ -116,7 +112,7 @@ frame_progress = 1.0
 position = Vector2(464, 194)
 sprite_frames = SubResource("SpriteFrames_m2va7")
 animation = &"GENERIC"
-frame = 11
+frame = 10
 frame_progress = 1.0
 flip_h = true
 
