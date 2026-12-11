@@ -53,10 +53,12 @@ bg_color = Color(0.14509805, 0.12156863, 0.32941177, 1)
 
 [sub_resource type="SystemFont" id="SystemFont_kclpg"]
 font_names = PackedStringArray("Ebrima")
+subpixel_positioning = 0
 
 [sub_resource type="SystemFont" id="SystemFont_e66o3"]
 font_names = PackedStringArray("Ink Free")
 font_italic = true
+subpixel_positioning = 0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t2dwb"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
